@@ -14,6 +14,6 @@ Each project folder includes:
 |---------|-------------|---------------|
 | Assistant | [Assistant.py](Assistant.py) | [Assistant.md](Assistant.md) |
 | Calculator | [Calculator.py](Calculator.py) | [Calculator.md](Calculator.md) |
-| Greet Message | [Greet_Message.py](Greet_Message.py) | [Greet_Message.md](Greet_Message.md) |
+| Greet Message | [Greet_message.py](Greet_message.py) | [Greet_message.md](Greet_message.md) |
 | Modified Rock, Paper, Scissors | [modified_Rock_Paper_Scissors.py](modified_Rock_Paper_Scissors.py) | [modified_Rock_Paper_Scissors.md](modified_Rock_Paper_Scissors.md) |
-| Number Guess Game | [Number_Guess_Game.py](Number_Guess_Game.py) | [Number_Guess_Game.md](Number_Guess_Game.md) |
+| Number Guess Game | [NumberGuess.py](NumberGuess.py) | [NumberGuess.md](NumberGuess.md) |
